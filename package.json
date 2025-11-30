@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "-": "^0.0.1",
+    "expo": "^54.0.13",
+    "expo-cli": "^4.0.17",
+    "g": "^2.0.1",
+    "react-native": "^0.82.0",
+    "react-native-maps": "1.20.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
